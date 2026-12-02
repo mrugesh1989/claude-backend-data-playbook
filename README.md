@@ -1,6 +1,6 @@
 # Backend & Data Engineering Playbook — Claude Skill
 
-One Claude skill that combines planning, TDD, debugging, verification, code review, API design, security, observability, performance, SQL, data pipelines, data validation, and deploy/incident practices.
+One Claude skill (about 78 KB) built from 15 popular open-source skills: planning, TDD, debugging, verification, code review (giving and receiving), codebase design, domain modeling, API design, security, observability, backend performance, SQL, data validation, data pipelines, and deploy/incident practices.
 
 The skill file is [`backend-data-playbook/SKILL.md`](backend-data-playbook/SKILL.md).
 
